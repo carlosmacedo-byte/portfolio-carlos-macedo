@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cm-grad" x1="6" y1="10" x2="58" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6EA85D" />
+      <stop offset="50%" stop-color="#49743D" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#09090B" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#cm-grad)" stroke-opacity="0.65" stroke-width="2" />
+  <text
+    x="50%"
+    y="53%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    fill="url(#cm-grad)"
+    font-family="Space Grotesk, Inter, system-ui, sans-serif"
+    font-size="24"
+    font-weight="700"
+    letter-spacing="-1"
+  >
+    CM
+  </text>
+</svg>
