@@ -60,17 +60,16 @@ export const PROJECTS = [
     tags: ['React', 'JavaScript (ES6+)', 'APIs REST', 'Moedas & Cripto'],
     links: [
       {
-        label: 'Repositório GitHub',
-        href: 'https://github.com/carlosmacedo-byte/Currency-Converter-V3.0',
+        label: 'Acessar Projeto',
+        href: 'https://carlosmacedo-byte.github.io/currency-converter',
         type: 'primary',
-        icon: 'github',
+        icon: 'external',
       },
       {
-        label: 'Acessar Projeto',
-        href: 'https://carlosmacedoo.com.br/currencyconverter',
+        label: 'Repositório GitHub',
+        href: 'https://github.com/carlosmacedo-byte/currency-converter',
         type: 'secondary',
-        icon: 'external',
-        note: 'Em breve no domínio',
+        icon: 'github',
       },
     ],
   },
