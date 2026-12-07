@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { Clock, ExternalLink, ZoomIn } from 'lucide-react'
+import { ArrowUpRight, Clock, ExternalLink, ZoomIn } from 'lucide-react'
 import { FaGithub, FaInstagram } from 'react-icons/fa'
 import { SiTelegram, SiWhatsapp } from 'react-icons/si'
 
@@ -163,12 +163,37 @@ export default function ProjectCard({ project, isSpotlight = false, onOpenZoom }
           {project.channels?.length > 0 && (
             <div className="mt-6 border-t border-white/10 pt-5">
               <p className="mb-2.5 text-xs font-semibold tracking-wider text-zinc-400 uppercase">
-                Status dos Canais &amp; Repositório
+                Canais do Agente &amp; Repositório
               </p>
               <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
                 {project.channels.map((item) => {
                   const ChannelIcon = CHANNEL_ICONS[item.icon] || Clock
                   const toneClass = CHANNEL_TONES[item.tone] || CHANNEL_TONES.zinc
+
+                  if (item.href) {
+                    return (
+                      <a
+                        key={item.channel}
+                        href={item.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={`group/channel flex items-start justify-between gap-2 rounded-xl border px-3 py-2.5 transition-all duration-200 hover:brightness-125 ${toneClass}`}
+                      >
+                        <div className="flex min-w-0 items-start gap-2.5">
+                          <ChannelIcon className="mt-0.5 h-4 w-4 shrink-0" />
+                          <div className="min-w-0">
+                            <p className="text-xs font-semibold text-white">
+                              {item.channel}
+                            </p>
+                            <p className="text-[11px] leading-snug opacity-95">
+                              {item.status}
+                            </p>
+                          </div>
+                        </div>
+                        <ArrowUpRight className="mt-0.5 h-3.5 w-3.5 shrink-0 opacity-75 transition-transform duration-200 group-hover/channel:translate-x-0.5 group-hover/channel:-translate-y-0.5 group-hover/channel:opacity-100" />
+                      </a>
+                    )
+                  }
 
                   return (
                     <div

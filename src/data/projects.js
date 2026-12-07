@@ -92,13 +92,15 @@ export const PROJECTS = [
     channels: [
       {
         channel: 'WhatsApp',
-        status: 'Em implementação via API Oficial',
+        status: 'Online • Testar agente',
+        href: 'https://wa.me/553172684546',
         icon: 'whatsapp',
         tone: 'green',
       },
       {
         channel: 'Telegram',
-        status: 'Disponível em breve',
+        status: 'Online • @sr_aa_bot',
+        href: 'https://t.me/sr_aa_bot',
         icon: 'telegram',
         tone: 'blue',
       },
