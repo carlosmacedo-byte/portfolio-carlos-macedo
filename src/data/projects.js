@@ -106,7 +106,8 @@ export const PROJECTS = [
       },
       {
         channel: 'GitHub',
-        status: 'Disponível em breve',
+        status: 'Acessar repositório',
+        href: 'https://github.com/carlosmacedo-byte/Agent-AI-Sr-AA',
         icon: 'github',
         tone: 'zinc',
       },

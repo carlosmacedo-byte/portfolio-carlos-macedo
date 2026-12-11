@@ -18,7 +18,7 @@ const CHANNEL_ICONS = {
 const CHANNEL_TONES = {
   green: 'border-aid-green-400/35 bg-aid-green-500/15 text-aid-green-200',
   blue: 'border-aid-blue-400/50 bg-aid-blue-500/20 text-aid-blue-200',
-  zinc: 'border-white/15 bg-white/5 text-zinc-300',
+  zinc: 'border-white/15 bg-white/5 text-zinc-200 hover:border-aid-green-400/50 hover:bg-white/10',
 }
 
 export default function ProjectCard({ project, isSpotlight = false, onOpenZoom }) {
